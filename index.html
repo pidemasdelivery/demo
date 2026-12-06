@@ -199,7 +199,8 @@ footer{padding:28px 0 40px;color:#6B5E55;font-size:14px;text-align:center}
 <span>© 2026 GRUPO PIDEMAS E.I.R.L. · RUC 20614781468</span><span style="font-size:11.5px">Esta página es una demostración: los pedidos de la demo no son reales.</span></footer>
 <script>document.getElementById('waCta').href='https://wa.me/51986233533?text='+encodeURIComponent('Hola Pidemás, vi la demo y quiero afiliar mi negocio.');
 (function(){var U='https://pidemas.pe/inscripcion/';if(!/Android/i.test(navigator.userAgent))return;var I='intent://pidemas.pe/inscripcion/#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(U)+';end';document.querySelectorAll('a.pdAfiliar').forEach(function(a){a.href=I})})();</script>
-<script id="pd-pasos-motor">/* ===== Pidemás · Pedido por pasos (motor común de admin, motorizado y negocio) =====
+<script id="pd-pasos-motor">
+/* ===== Pidemás · Pedido por pasos (motor común de admin, motorizado y negocio) =====
    Se dibuja dentro de una caja aislada (Shadow DOM): ningún CSS ni script viejo de la página
    puede cambiar su diseño. Cada panel le pasa un "modelo" con sus pasos. */
 (function(){
@@ -242,7 +243,7 @@ button{font-family:inherit;-webkit-tap-highlight-color:transparent}
 .card.d{background:#FFFFFF;opacity:1}
 .card.a{background:#FFFFFF;border:1.5px solid #C4410C;box-shadow:0 6px 18px rgba(196,65,12,.10);opacity:1}
 .head{width:100%;display:flex;align-items:center;gap:12px;padding:14px;background:transparent;border:0;text-align:left;color:inherit;cursor:pointer}
-.card.l .head{cursor:default}
+.card.l .head{cursor:default}.card.l.v .head{cursor:pointer}
 .dot{flex:0 0 34px;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;background:#EADFD6;color:#6B5E55}
 .card.d .dot{background:#15803D;color:#FFFFFF}.card.a .dot{background:#C4410C;color:#FFFFFF}
 .hx{flex:1 1 0%;min-width:0}
@@ -256,13 +257,21 @@ button{font-family:inherit;-webkit-tap-highlight-color:transparent}
 .wn{font-size:17px;font-weight:800;overflow-wrap:anywhere}.ws{font-size:13px;color:#6B5E55;font-weight:500}
 .st{display:flex;align-items:center;gap:8px;padding:10px 12px;border-radius:12px;background:#FFF4EC;color:#9A330A;font-size:14px;font-weight:600;line-height:1.35}
 .st .pt{width:8px;height:8px;border-radius:50%;background:#C4410C;flex:0 0 8px}
-.st.ok{background:#E9F6EE;color:#0F5E2E;font-weight:700}.st.mal{background:#FDE8E8;color:#9B1C1C;font-weight:700}
+.st.ok{background:#E9F6EE;color:#0F5E2E;font-weight:700}
+.b:not([aria-label])>svg,a.b:not([aria-label])>svg,.bt:not([aria-label])>svg{display:none!important}
+.nvb{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:12px;background:#FDEBDF;color:#9A330A;font-size:13px;font-weight:800;line-height:1.3;width:100%;box-sizing:border-box}.nvb i{flex:0 0 8px;width:8px;height:8px;border-radius:50%;background:#C4410C}.nvb em{margin-left:auto;font-style:normal;font-variant-numeric:tabular-nums}
+.nvA{display:flex;gap:8px;margin-top:-4px}.nvA .b{flex:1 1 0;height:50px;font-size:15px}.st.mal{background:#FDE8E8;color:#9B1C1C;font-weight:700}
+.sum .st span{color:inherit}
 .addr{display:flex;gap:10px;align-items:flex-start}.addr svg{flex:0 0 22px;margin-top:2px}
 .at{font-size:18px;font-weight:700;line-height:1.3;overflow-wrap:anywhere}.ar{font-size:14px;color:#6B5E55;margin-top:3px;overflow-wrap:anywhere}
 .btns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.btns.b2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .b{height:48px;border-radius:12px;border:1px solid #F1E4DA;background:#FFFFFF;color:#1F1A17;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;padding:0 8px;text-decoration:none}
-.b.o{border:0;background:#C4410C;color:#FFFFFF}.b.g{border:0;background:#15803D;color:#FFFFFF}
-.b.soft{height:46px;border:1px solid #F1C9B6;background:#FFF4EC;color:#9A330A}
+.b.o{border:0;background:#C4410C;color:#FFFFFF}.b:active{filter:brightness(.92)}.b.rojo,.b.r{color:#B42318;border-color:#F4C7C3}.b.g{border:0;background:#15803D;color:#FFFFFF}
+.b.soft{display:flex;align-items:center;justify-content:flex-start;gap:12px;min-height:64px;height:auto!important;padding:10px 16px 10px 10px!important;border:1.5px dashed #E2A07E!important;border-radius:18px!important;background:#FFFFFF!important;color:#9A330A!important;font-size:15.5px;font-weight:800;line-height:1.25;text-align:left;box-shadow:0 2px 8px rgba(196,65,12,.08);cursor:pointer;transition:transform .12s}.b.soft:active{transform:scale(.98)}.avaW{position:relative;flex:0 0 auto;display:block;cursor:pointer;border-radius:50%}.avaW:active{transform:scale(.97)}.avaC{position:absolute;right:-3px;bottom:-3px;width:34px;height:34px;border-radius:50%;background:#C4410C;color:#FFFFFF;border:3px solid #FFFFFF;box-sizing:border-box;display:flex;align-items:center;justify-content:center;font-weight:800;box-shadow:0 3px 8px rgba(196,65,12,.35)}.avaC svg{width:17px;height:17px}.b.soft>svg{display:none}.b.soft::before{content:'';flex:0 0 46px;width:46px;height:46px;border-radius:14px;background:#C4410C url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%208h3l2-3h6l2%203h3v11H4z%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2213%22%20r%3D%223.5%22%2F%3E%3C%2Fsvg%3E') center/24px no-repeat;box-shadow:0 4px 10px rgba(196,65,12,.28)}.b.soft.ok{border-style:solid!important;border-color:#9BD3B0!important;background:#E9F6EE!important;color:#0F5E2E!important;box-shadow:none}.b.soft.ok::before{background:#146C36 url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m5%2012%205%205%209-10%22%2F%3E%3C%2Fsvg%3E') center/22px no-repeat;box-shadow:none}
+.vto{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;border-radius:12px;background:#E9F6EE;color:#15803D;font-weight:700;font-size:15px}
+.vto b{font-size:17px;font-weight:800;color:#15803D;white-space:nowrap}
+.vto.bad{background:#FDE8E8;color:#B42318}.vto.bad b{color:#B42318}
+.vto.info{background:#FFF4EC;color:#9A330A}.vto.info b{color:#9A330A}
 .b[disabled]{opacity:.45;pointer-events:none}
 .code{padding:18px 14px;border-radius:16px;background:#1F1A17;color:#FFFFFF;text-align:center}
 .code .k{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#F6C7AE}
@@ -271,12 +280,13 @@ button{font-family:inherit;-webkit-tap-highlight-color:transparent}
 .note{display:flex;gap:10px;align-items:center;padding:12px 14px;border-radius:14px;background:#FFF9F5;font-size:14px;line-height:1.45}.note svg{flex:0 0 20px}
 .box{padding:12px;border-radius:14px;border:1px dashed #E3CFC2;font-size:14px;line-height:1.5}
 .box .k,.lbl{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#6B5E55;margin-bottom:4px}
-.li{display:flex;justify-content:space-between;gap:10px}.li b{white-space:nowrap}
+.li{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;min-width:0}.li>span{flex:0 1 auto;min-width:0}.li>b{flex:0 1 auto;min-width:0;text-align:right;white-space:normal;overflow-wrap:anywhere}.li.col{flex-direction:column;gap:2px}.li.col>b{text-align:left;white-space:pre-line}.li>span{color:#6B5E55;font-weight:500}.li>b{font-weight:600;color:#1F1A17}.li.t{margin-top:4px;padding-top:6px;border-top:1px dashed #E3CFC2}.li.t>span{color:#1F1A17;font-weight:700}.li.t>b{font-weight:800}.box .tx{font-size:15px;line-height:1.5;font-weight:500;color:#1F1A17;white-space:pre-line;overflow-wrap:anywhere}
+.wn,.ws,.at,.ar{overflow-wrap:anywhere;min-width:0}.who>div{min-width:0;flex:1 1 auto}
 .amt{padding:18px 14px;border-radius:16px;background:#FDEBDF;text-align:center}
 .amt .k{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#9A330A}
 .amt .n{font-size:44px;font-weight:800;margin-top:4px;letter-spacing:-.02em;line-height:1.1}
 .pill{display:inline-flex;align-items:center;gap:6px;margin-top:8px;height:30px;padding:0 12px;border-radius:999px;background:#FFFFFF;font-size:14px;font-weight:700}
-.sum{padding:12px 14px;border-radius:14px;background:#FFF9F5;font-size:15px;display:flex;flex-direction:column;gap:6px}.sum span{color:#6B5E55}
+.sum{padding:12px;border-radius:14px;border:1px dashed #E3CFC2;background:transparent;font-size:15px;display:flex;flex-direction:column;gap:4px}.sum span{color:#6B5E55}.sum .lbl{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#6B5E55;margin:0 0 2px}
 .qr{display:flex;gap:12px;align-items:center;width:100%;padding:12px;border-radius:14px;border:1.5px solid #E4D3F5;background:#FFFFFF;text-align:left;color:#1F1A17;cursor:zoom-in}
 .qr .im{flex:0 0 84px;width:84px;height:84px;border-radius:10px;border:1px solid #F1E4DA;background:#FFFFFF center/contain no-repeat;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B5E55;text-align:center}
 .qr .t{display:flex;flex-direction:column;gap:3px;min-width:0}
@@ -320,8 +330,8 @@ button{font-family:inherit;-webkit-tap-highlight-color:transparent}
 
   function head(s,i,open){
     const cls=s.state==='done'?'d':s.state==='active'?'a':'l';
-    const sub=s.state==='locked'?s.locked:(s.state==='done'&&!open?s.sum:'');
-    return `<div class="card ${cls}${open?' open':''}" data-i="${i}"><button type="button" class="head" data-toggle="${i}" aria-expanded="${open}"><span class="dot">${s.state==='done'?I.check:(i+1)}</span><span class="hx"><span class="ht">${E(s.title)}</span>${sub?`<span class="hs">${E(sub)}</span>`:''}</span>${s.state==='locked'?I.lock:I.chev}</button>${open&&s.state!=='locked'?`<div class="body">${s.body||''}</div>`:''}</div>`;
+    const sub=s.state==='locked'?(s.ver?(open?'':'Aún no llega · toca para revisar'):s.locked):(s.state==='done'&&!open?s.sum:'');
+    return `<div class="card ${cls}${s.ver?' v':''}${open?' open':''}" data-i="${i}"><button type="button" class="head" data-toggle="${i}" aria-expanded="${open}"><span class="dot">${s.state==='done'?I.check:(i+1)}</span><span class="hx"><span class="ht">${E(s.title)}</span>${sub?`<span class="hs">${E(sub)}</span>`:''}</span>${s.state==='locked'&&!s.ver?I.lock:I.chev}</button>${open&&(s.state!=='locked'||s.ver)?`<div class="body">${s.body||''}</div>`:''}</div>`;
   }
 
   function render(){
@@ -330,7 +340,7 @@ button{font-family:inherit;-webkit-tap-highlight-color:transparent}
     if(!m){close();return}
     cur.m=m;
     const ai=m.steps.findIndex(s=>s.state==='active');
-    const key=ai+'|'+JSON.stringify([m.title,m.chip,m.steps.map(s=>[s.state,s.title,s.sum,s.body]),m.cta&&[m.cta.label,m.cta.off,m.cta.green,m.cta.hint],m.fin,m.alt&&m.alt.map(a=>a.label),m.err,cur.open]);
+    const key=ai+'|'+JSON.stringify([m.title,m.chip,m.steps.map(s=>[s.state,s.title,s.sum,s.body,!!s.ver]),m.cta&&[m.cta.label,m.cta.off,m.cta.green,m.cta.hint],m.fin,m.alt&&m.alt.map(a=>a.label),m.err,cur.open]);
     if(key===cur.key)return;
     const act=cur.root.activeElement;
     if(act&&act.tagName==='INPUT'&&cur.lastActive===ai)return;
@@ -357,7 +367,7 @@ button{font-family:inherit;-webkit-tap-highlight-color:transparent}
   function wire(){
     const r=cur.root,m=cur.m;
     r.querySelector('.back').onclick=()=>close();
-    r.querySelectorAll('[data-toggle]').forEach(b=>b.onclick=()=>{const i=+b.dataset.toggle;const s=m.steps[i];if(!s||s.state==='locked')return;cur.open[i]=!cur.open[i];cur.key=null;render()});
+    r.querySelectorAll('[data-toggle]').forEach(b=>b.onclick=()=>{const i=+b.dataset.toggle;const s=m.steps[i];if(!s||(s.state==='locked'&&!s.ver))return;cur.open[i]=!cur.open[i];cur.key=null;render()});
     r.querySelectorAll('[data-alt]').forEach(b=>b.onclick=()=>{const a=m.alt[+b.dataset.alt];if(a&&a.run)a.run()});
     r.querySelectorAll('[data-act]').forEach(b=>{const f=m.acts&&m.acts[b.dataset.act];if(!f)return;const ev=b.tagName==='INPUT'?'input':'click';b.addEventListener(ev,e=>f(b,e))});
     const sl=r.querySelector('.sl');if(!sl||!m.cta)return;
@@ -407,7 +417,7 @@ button{font-family:inherit;-webkit-tap-highlight-color:transparent}
     const root=host.attachShadow({mode:'open'});try{flechas(root)}catch(_){}
     document.body.appendChild(host);
     /* en el motorizado el menú de abajo queda visible también en el detalle */
-    try{const nh=(()=>{const A=window.pdAppMoto||window.pdAppNeg||window.pdAppAdm;return A&&A.navH?A.navH():0})();if(nh>0)host.style.bottom=nh+'px'}catch(_){}
+    try{const nh=(()=>{const A=window.pdAppMoto||window.pdAppNeg||window.pdAppAdm;return A&&A.navH&&A.navEnDetalle!==false?A.navH():0})();if(nh>0)host.style.bottom=nh+'px'}catch(_){}
     cur={host,root,model,ocultas:[],open:{},key:null,lastActive:-2,onClose:opts&&opts.onClose,ov:document.documentElement.style.overflow};
     document.documentElement.style.overflow='hidden';
     cur.propio=propio();
@@ -431,7 +441,7 @@ button{font-family:inherit;-webkit-tap-highlight-color:transparent}
     hora:d=>{if(!d)return '';const x=new Date(d);return isNaN(x)?'':x.toLocaleTimeString('es-PE',{hour:'numeric',minute:'2-digit',hour12:true,timeZone:'America/Lima'}).replace(/\s?a\.?\s?m\.?/i,' am').replace(/\s?p\.?\s?m\.?/i,' pm')},
     usuario:t=>{const m=/^\s*@([a-z0-9._]{3,35})\s*$/i.exec(String(t||''))||(/[a-z]/i.test(String(t||''))&&/^\s*([a-z0-9._]{3,35})\s*$/i.exec(String(t||'')));return m?m[1].toLowerCase():''},
     tel:t=>{const us=util.usuario(t);if(us)return us;const d=String(t||'').replace(/\D/g,'');if(!d)return '';return d.startsWith('51')&&d.length>9?d:(d.length===9?'51'+d:d)},
-    maps:(lat,lng,txt,url)=>{if(lat!=null&&lng!=null&&lat!==''&&lng!=='')return 'https://www.google.com/maps/dir/?api=1&destination='+lat+','+lng;if(url)return url;return txt?'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(txt):''},
+    maps:(lat,lng,txt,url)=>{if(lat!=null&&lng!=null&&lat!==''&&lng!=='')return 'https://www.google.com/maps/search/?api=1&query='+lat+','+lng;if(url)return url;return txt?'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(txt):''},
     ini:t=>String(t||'?').trim().charAt(0)||'?',
     who:(nombre,sub,foto,redondo)=>`<div class="who"><span class="av${redondo?' r':''}"${foto?` style="background-image:url('${E(foto)}')"`:''}>${foto?'':E(String(nombre||'?').trim().charAt(0))}</span><div style="min-width:0"><div class="wn">${E(nombre||'—')}</div><div class="ws">${sub||''}</div></div></div>`,
     addr:(t,r)=>t?`<div class="addr">${I.pin}<div><div class="at">${E(t)}</div>${r?`<div class="ar">Ref.: ${E(r)}</div>`:''}</div></div>`:'',
@@ -470,6 +480,7 @@ button{font-family:inherit;-webkit-tap-highlight-color:transparent}
   }
   window.PdPasos={open,close,flechas,render:()=>{if(cur){cur.key=null;render()}},isOpen:()=>!!cur,util,css:CSS};
 })();
+
 </script>
 <script id="pd-demo-app">/* ===== Pidemás · Demo en vivo =====
    Un pedido de principio a fin con el diseño de las apps: la tienda (cliente), el panel del negocio
@@ -1190,7 +1201,7 @@ const QR='<svg width="100%" height="100%" viewBox="-2 -2 29 29" role="img" aria-
     p:{tab:'inicio',v:null,prep:20,pa:null},m:{tab:'inicio',v:null,disp:true,caja:0,movs:[],cod:['','','',''],cob:false},
     ord:null,ventas:0,entregados:0,cal:[],cuentas:{debe:0,debes:0},tiempos:[],hist:[]};
   const R=()=>RUBROS.find(r=>r.k===S.rubro);
-  const enlace=r=>'pidemas.pe/?negocio='+String(r?r.neg:'tu-negocio').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  const enlace=r=>'pidemas.pe/'+String(r?r.neg:'tunegocio').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'');
   const pausado=()=>S.pausa>Date.now();
   const abT=()=>S.abierto&&!pausado();
   const hora=t=>new Date(t).toLocaleTimeString('es-PE',{hour:'numeric',minute:'2-digit'});
@@ -1266,7 +1277,7 @@ const QR='<svg width="100%" height="100%" viewBox="-2 -2 29 29" role="img" aria-
     const modal=S.t.modal?modalEnviado():'';
     return {head,body:h,foot,modal,pag:'ped'};
   }
-  function modalEnviado(){const o=S.ord;return `<div class="hbg" style="position:absolute"></div><section class="qs" role="dialog" aria-modal="true" aria-label="Pedido enviado" style="position:absolute"><div class="grab" aria-hidden="true"></div><div class="hh"><div class="tt"><div class="k">Tu pedido</div><h2>¡Pedido enviado!</h2></div></div><div class="hb"><div style="display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center"><span style="width:60px;height:60px;border-radius:50%;background:#15803D;color:#FFFFFF;display:flex;align-items:center;justify-content:center">${IC.check}</span><div style="font-size:15px;color:#6B5E55">${E(R().neg)} ya recibió tu pedido y lo confirmará en breve.</div><div class="cdh" style="width:100%;box-sizing:border-box;align-items:center;gap:2px"><div class="lbh">N.º de pedido</div><div style="font-size:24px;font-weight:800;letter-spacing:.08em">${E(o.code)}</div></div></div></div><div class="hf"><button type="button" class="bp" data-a="tseg">Ver seguimiento</button><button type="button" class="bt" data-a="tcerrarm">Seguir comprando</button></div></section>`}
+  function modalEnviado(){const o=S.ord;return `<div class="hbg" style="position:absolute"></div><section class="qs" role="dialog" aria-modal="true" aria-label="Pedido enviado" style="position:absolute"><div class="grab" aria-hidden="true"></div><div class="hh"><div class="tt"><div class="k">Tu pedido</div><h2>¡Pedido enviado!</h2></div></div><div class="hb"><div style="display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center"><span style="width:60px;height:60px;border-radius:50%;background:#15803D;color:#FFFFFF;display:flex;align-items:center;justify-content:center">${IC.check}</span><div style="font-size:15px;color:#6B5E55">${E(R().neg)} ya recibió tu pedido y lo confirmará en breve.</div><div class="cdh" style="width:100%;box-sizing:border-box;align-items:center;gap:2px"><div class="lbh">N.º de pedido</div><div style="font-size:24px;font-weight:800;letter-spacing:.08em">${E(o.code)}</div></div></div></div><div class="hf"><button type="button" class="bp" data-a="tseg">Ver seguimiento</button><button type="button" class="bt" style="flex:0 0 auto;width:auto;height:44px;padding:0 16px" data-a="tcerrarm">Seguir comprando</button></div></section>`}
   const PASOS=o=>[['Pedido recibido','El negocio está revisando tu pedido.',o.t.creado],['El negocio lo confirmó','Están preparando tu pedido.',o.t.aceptado],['Motorizado en camino al local','Ya tiene tu pedido asignado.',o.t.asignado],['Recogió tu pedido','Va camino a tu dirección.',o.t.recogido],['Llegando a tu dirección','Ten listo tu pago y tu celular.',o.t.llegando],['Pedido entregado','¡Gracias por pedir en Pidemás!',o.t.entregado]];
   const curPaso=o=>{const L=PASOS(o);let c=0;L.forEach((x,i)=>{if(x[2])c=i});return o.est==='entregado'?5:Math.min(5,c+(L[c][2]&&c<5&&!(c===0&&o.est==='nuevo')?0:0))};
   function tSeg(r){const o=S.ord;
@@ -1289,6 +1300,31 @@ const QR='<svg width="100%" height="100%" viewBox="-2 -2 29 29" role="img" aria-
     return {head:top('Pedido '+S.ord.code,'Califica tu pedido',back('tseg')),body:`<div class="cd" style="align-items:center;text-align:center"><b>¿Qué tal tu pedido de ${E(r.neg)}?</b>${st('n')}</div><div class="cd" style="align-items:center;text-align:center"><b>¿Qué tal el servicio de Carlos?</b>${st('m')}</div><div class="fld"><label for="tcom">Comentario (opcional)</label><input id="tcom" value="${E(S.t.com)}" data-in="com" placeholder="Cuéntanos cómo te fue"></div>`,foot:`<button type="button" class="cbar c" data-a="tcalok"${ok?'':' disabled'}>Enviar calificación</button>`,pag:'cal'}}
 
   /* ================= PANEL DEL NEGOCIO ================= */
+  const EST={nuevo:['n','Nuevo'],pago:['w','Coordinando el pago'],prep:['w','Preparando'],listo:['w','Listo para recojo'],asignado:['w','Motorizado en camino'],local:['w','Motorizado en tu local'],camino:['on','En camino'],llegando:['on','Llegando'],cobro:['on','Cobrando'],entregado:['on','Entregado']};
+  /* ===== Panel del negocio: igual que la app actual (Inicio, Pedidos, Productos, Perfil) ===== */
+  const BEL='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>';
+  const IK={check:'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+    chev:'<svg class="chev" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>',
+    lock:'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#8A7B70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',
+    arrow:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+    pin:'<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#C4410C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
+    msg:'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#15803D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>',
+    info:'<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#C4410C" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5M12 7.6v.01"/></svg>'};
+  const iniciales=t=>String(t||'P').trim().split(/\s+/).slice(0,2).map(w=>w.charAt(0)).join('').toUpperCase();
+  const fechaHoy=()=>new Date().toLocaleDateString('es-PE',{weekday:'long',day:'numeric',month:'short'}).replace('.','');
+  /* cabecera de Inicio: avatar, fecha, saludo, ayuda y avisos (igual que la app) */
+  const hdInicio=(ini,nombre,k)=>`<div class="hd row" style="flex-direction:row;align-items:center;gap:12px"><span style="flex:0 0 48px;width:48px;height:48px;border-radius:50%;background:${k==='p'?'#C4410C':'#FDEBDF'};color:${k==='p'?'#FFFFFF':'#C4410C'};display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px">${E(ini)}</span><span style="flex:1 1 0%;display:flex;flex-direction:column;min-width:0"><span style="font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#6B5E55">${E(fechaHoy())}</span><b style="font-size:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Hola, ${E(nombre)}</b></span><button type="button" class="ib" data-a="${k}fake" data-msg="En la app real abre la guía paso a paso." aria-label="Ayuda">${IC.help}</button><button type="button" class="ib" data-a="${k}fake" data-msg="Aquí llegan los avisos de Pidemás y los pagos por confirmar." aria-label="Avisos">${BEL}</button></div>`;
+  /* tarjeta de pedido con su barra de etapas */
+  const etapasBar=(L,cur,fin)=>`<span style="display:grid;grid-template-columns:repeat(${L.length},minmax(0,1fr));gap:6px">${L.map((t,i)=>{const d=fin||i<cur,a=!fin&&i===cur;return `<span style="display:flex;flex-direction:column;gap:6px;min-width:0"><i style="display:block;height:5px;border-radius:99px;background:${d?'#15803D':a?'#C4410C':'#F1E4DA'}"></i><small style="font-size:11.5px;font-weight:${d||a?800:600};color:${d?'#15803D':a?'#C4410C':'#8A7B70'};white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${E(t)}</small></span>`}).join('')}</span>`;
+  const pillPago=t=>`<span style="display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:999px;background:#F1E8FB;color:#6B3FA0;font-size:14px;font-weight:800">${IC.store?IC.store.replace(/width="\d+"/,'width="16"').replace(/height="\d+"/,'height="16"'):''}${E(t)}</span>`;
+  const etapaNeg=o=>({nuevo:0,pago:1,prep:2,listo:3,asignado:3,local:3,camino:4,llegando:4,cobro:4,entregado:5})[o.est];
+  function pCard(o){const nuevo=o.est==='nuevo',e=etapaNeg(o),fin=o.est==='entregado';
+    const sub=nuevo?'hace un momento':o.est==='pago'?'Coordinando el pago':o.est==='prep'?'Listo en '+o.prep+' min':o.est==='listo'?'Esperando motorizado':o.est==='asignado'?'Motorizado en camino a tu local':o.est==='local'?'Motorizado en tu local':fin?'Entregado':'En camino al cliente';
+    return `<button type="button" class="oc${nuevo?' a':''}" data-a="pver">${nuevo?`<span style="display:flex;align-items:center;gap:8px;padding:10px 12px;border-radius:12px;background:#FDEBDF;color:#9A330A;font-size:14px;font-weight:800"><i style="flex:0 0 8px;width:8px;height:8px;border-radius:50%;background:#C4410C"></i>Pedido nuevo · acéptalo para prepararlo</span>`:''}
+      <span style="display:flex;align-items:center;justify-content:space-between;gap:8px">${pillPago(o.pago==='efectivo'||S.p.pa==='efectivo'?'Efectivo':'Yape')}<b style="font-size:20px">${M(o.total)}</b></span>
+      <span style="display:flex;flex-direction:column;gap:2px"><small style="font-size:13px;font-weight:700;color:#6B5E55">${E(o.code)} · ${E(sub)}</small><b style="font-size:18px">${E(S.t.nom)}</b></span>
+      ${etapasBar(['Aceptar','Pago','Preparar','Recojo','Entregado'],e,fin)}
+      ${nuevo?'<span class="b o" style="height:48px">Ver y aceptar</span>':''}</button>`}
   function vP(){
     const r=R();
     if(!r)return {head:'',body:`<div class="vac2"><span class="ptile">${ICO.lista}</span><b>Tu panel de negocio</b><span>Cuando elijas un rubro, aquí verás tus pedidos y tus productos.</span></div>`};
@@ -1297,84 +1333,121 @@ const QR='<svg width="100%" height="100%" viewBox="-2 -2 29 29" role="img" aria-
     if(S.p.v==='ped'&&o)return pPedido(r,o);
     if(S.p.v)return pHerr(r,S.p.v);
     if(S.p.tab==='productos')return {head:top('Tu carta','Productos'),body:pProductos(),nav,pag:'prod'};
-    if(S.p.tab==='perfil')return {head:top('Tu negocio',r.neg),body:pPerfil(r),nav,pag:'perf'};
+    if(S.p.tab==='perfil')return {head:top('Mi cuenta','Mi perfil'),body:pPerfil(r),nav,pag:'perf'};
     if(S.p.tab==='pedidos')return {head:top('Tus pedidos','Pedidos'),body:o?pCard(o):'<div class="vac">Aún no hay pedidos. Haz uno desde la tienda.</div>',nav,pag:'peds'};
-    const fecha=new Date().toLocaleDateString('es-PE',{weekday:'long',day:'numeric',month:'short'});
-    const head=`<div class="hd row"><span style="display:flex;flex-direction:column;min-width:0"><span style="font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#6B5E55">${E(fecha)}</span><b style="font-size:20px">Hola, ${E(r.neg)}</b></span><button type="button" class="swb${S.abierto?' on':''}" data-a="pabierto" aria-pressed="${S.abierto}"><i></i>${S.abierto?'Abierto':'Cerrado'}</button></div>`;
-    let h=`<div class="cols2"><div class="kp"><span>Ventas de hoy</span><b>${M(S.ventas)}</b></div><div class="kp"><span>Entregados hoy</span><b>${S.entregados}</b></div></div>`;
-    if(pausado())h+=`<div class="bnr">Tu tienda está en pausa hasta las ${hora(S.pausa)}. <button type="button" class="lnk" data-a="preanudar">Reanudar ahora</button></div>`;
-    h+=`<div class="lbl2">Pedidos de hoy</div>`+(o?pCard(o):'<div class="vac">Aún no hay pedidos. Cuando un cliente pida en tu tienda, suena aquí.</div>');
-    h+=`<div class="lbl2">Mi tienda</div><div class="cd" style="gap:10px"><div style="display:flex;align-items:center;gap:8px;border:1px solid #F1E4DA;border-radius:14px;padding:6px 6px 6px 12px;background:#FFF9F5"><span style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700;font-size:14px">pidemas.pe/?negocio=${E(String(r.neg).toLowerCase().replace(/[^a-z0-9]+/g,'-'))}</span><button type="button" class="b o" style="height:38px;padding:0 14px;width:auto;flex:0 0 auto" data-a="pfake" data-msg="En la app real se copia tu enlace para pegarlo en WhatsApp, Facebook o Instagram.">Copiar</button></div><div class="cols2" style="margin:0"><button type="button" class="b g" style="height:44px" data-a="pfake" data-msg="En la app real se abre WhatsApp con «Pide aquí:» y tu enlace.">Compartir</button><button type="button" class="b" style="height:44px" data-a="pfake" data-msg="En la app real se abre tu carta tal como la ve el cliente.">Ver mi tienda</button></div></div>`;
-    h+=`<div class="lbl2">Herramientas</div>`+herr();
-    return {head,body:h,nav,pag:'ini'};
+    const pz=pausado();
+    let h=`<div class="dsp${S.abierto&&!pz?'':' off'}" style="align-items:flex-start"><span class="pt" style="margin-top:6px"></span><span style="flex:1 1 0%;display:flex;flex-direction:column;gap:2px;min-width:0"><b style="font-size:17px">${pz?'En pausa hasta las '+hora(S.pausa):S.abierto?'Recibiendo pedidos':'Tienda cerrada'}</b><span style="font-size:14px;color:#6B5E55">${pz?'Nadie puede pedir hasta esa hora.':S.abierto?'Tu tienda está abierta en Pidemás.':'Tus clientes ven «Cerrado».'}</span><button type="button" class="lnk" data-a="pfake" data-msg="En la app real ves y cambias tu horario de cada día." style="align-self:flex-start;margin-top:4px;font-weight:800;color:#C4410C;background:none;border:0;padding:0;font-size:14px;cursor:pointer">Horario de la semana ›</button></span><button type="button" class="bt" style="flex:0 0 auto;width:auto;height:44px;padding:0 16px" ${pz?'data-a="preanudar"':'data-pv="pausa"'}>${pz?'Reanudar':'Pausar'}</button></div>`;
+    h+=`<div class="cd" style="gap:10px"><div class="lbl" style="margin:0">Mi tienda</div><div style="display:flex;align-items:center;gap:8px;border:1px solid #F1E4DA;border-radius:14px;padding:6px 6px 6px 12px;background:#FFF9F5"><span style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700;font-size:14px">${E(enlace(r))}</span><button type="button" class="b o" style="height:40px;padding:0 16px;width:auto;flex:0 0 auto" data-a="pcopiar">Copiar</button></div><div class="cols2" style="margin:0"><button type="button" class="b g" style="height:46px" data-a="pcompartir">Compartir</button><button type="button" class="b" style="height:46px" data-a="pfake" data-msg="En la app real se abre tu tienda tal como la ve el cliente.">Ver mi tienda</button></div></div>`;
+    h+=`<div class="two"><button type="button" class="mt" data-pv="pagos"><span>Efectivo de hoy</span><b>${M(S.efHoy||0)}</b><small>Cobrado en tus pedidos</small></button><button type="button" class="mt" data-pt="pedidos"><span>Entregados hoy</span><b>${S.entregados}</b><small>Ver pedidos de hoy</small></button></div>`;
+    if(o&&o.est!=='entregado')h+=`<div class="kick" style="margin:4px 2px 0">${nuevo?'Pedido nuevo':'Pedidos en curso'}</div>`+pCard(o);
+    else h+=`<div class="vac">${o?'Pedido entregado. Puedes hacer otro desde la tienda.':'Aún no hay pedidos. Cuando un cliente pida en tu tienda, suena aquí.'}</div>`;
+    return {head:hdInicio(iniciales(r.neg),r.neg,'p'),body:h,nav,pag:'ini'};
   }
-  const EST={nuevo:['n','Nuevo'],prep:['w','Preparando'],listo:['w','Listo para recojo'],asignado:['w','Motorizado en camino'],local:['w','Motorizado en tu local'],camino:['on','En camino'],llegando:['on','Llegando'],cobro:['on','Cobrando'],entregado:['on','Entregado']};
-  function pCard(o){const e=EST[o.est];return `<button type="button" class="ocard${o.est==='nuevo'?' a':''}" data-a="pver"><span class="r1"><b>${E(o.code)}</b><b>${M(o.total)}</b></span><span class="r1"><span class="tg ${e[0]}">${E(e[1])}</span><span style="font-size:13px;color:#6B5E55">${hora(o.t.creado)} · ${o.pago==='efectivo'?'Efectivo':'Yape'}</span></span><span class="r2">${E(o.items.map(x=>x.q+'× '+x.n).join(' · '))}</span><span class="r2">${E(S.t.nom)} · ${E(S.t.dir)}</span>${o.est==='nuevo'?'<span class="b o" style="height:44px">Abrir y aceptar</span>':''}</button>`}
-  function herr(){const ag=S.prods.filter(p=>!p.on).length,prom=S.cal.length?S.cal.reduce((a,c)=>a+c.n,0)/S.cal.length:0;
-    const t=(k,ic,b,sm,on)=>`<button type="button" class="${on?'on':''}" data-pv="${k}"><span class="i">${ic}</span><span class="t"><b>${b}</b><small>${sm}</small></span></button>`;
-    return `<div class="tool">${t('pausa',IC.pause,pausado()?'En pausa':'Pausar pedidos',pausado()?'Hasta '+hora(S.pausa):'Si estás saturado',pausado())+t('agot',IC.layers,'Agotados',ag?ag+' agotado'+(ag>1?'s':''):'Apaga un producto')+t('pagos',IC.wallet,'Mis pagos',S.entregados?'Ver cuentas':'Quién debe qué')+t('rep',IC.chart,'Reportes','Ventas y tiempos')+t('cal',IC.star,'Calificaciones',S.cal.length?'★ '+prom.toFixed(1)+' de 5':'Lo que opinan')+t('qr',IC.qr,'Mi Yape (QR)','Listo para cobrar')}<button type="button" data-a="pguia"><span class="i">${IC.help}</span><span class="t"><b>Guía de uso</b><small>Paso a paso</small></span></button></div>`}
-  const PA={yape_negocio:['Paga todo al recibir con mi Yape','El motorizado le muestra tu QR'],solo_delivery:['Me pagó los productos, falta el delivery','El motorizado cobra solo el delivery'],pagado:['Me pagó todo, yo pago el delivery','Tú yapeas el delivery a Pidemás']};
-  function paso(i,cur,tit,res,body){const ok=i<cur,cu=i===cur,lock=i>cur;return `<div class="pso${ok?' ok':cu?' cur':' lock'}"><div class="ph2"><span class="n">${ok?IC.check:i+1}</span><span class="tx"><b>${tit}</b>${ok&&res?`<small>${res}</small>`:lock?'<small>Se abre en su momento</small>':''}</span></div>${cu?`<div class="pb">${body}</div>`:''}</div>`}
+  /* pasos con el mismo diseño de la app (tarjetas, barra de avance y botón para deslizar) */
+  function pasos(L,cur){return L.map((s,i)=>{const st=i<cur?'d':i===cur?'a':'l',open=i===cur;
+    return `<div class="card ${st}${open?' open':''}"><div class="head"><span class="dot">${st==='d'?IK.check:(i+1)}</span><span class="hx"><span class="ht">${E(s[0])}</span>${st==='d'&&s[1]?`<span class="hs">${E(s[1])}</span>`:st==='l'?`<span class="hs">${E(s[3]||'Se abre en su momento')}</span>`:''}</span>${st==='l'?IK.lock:IK.chev}</div>${open?`<div class="body">${s[2]}</div>`:''}</div>`}).join('')}
+  const topPasos=(kick,tit,chip,n,cur,a)=>`<div class="top"><div class="row">${back(a)}<div class="ttl" style="flex:1 1 0%;min-width:0"><div class="kick">${E(kick)}</div><div class="h1" style="font-size:21px">${E(tit)}</div></div>${chip?`<span class="chip">${E(chip)}</span>`:''}</div><div class="bars" style="grid-template-columns:repeat(${n},minmax(0,1fr))">${Array.from({length:n},(_,i)=>`<i class="${i<cur?'d':i===cur?'a':''}"></i>`).join('')}</div></div>`;
+  const desliza=(a,label,green,off,hint)=>`<button type="button" class="sl${green?' g':''}${off?' off':''}" ${off?'aria-disabled="true"':`data-a="${a}"`} aria-label="${E(label)}"><span class="fill"></span><span class="lb">${E(label)}</span><span class="kn">${IK.arrow}</span></button><div class="hint">${E(hint||(off?'':'Desliza hacia la derecha para avanzar'))}</div>`;
+  const nota=t=>`<div class="note">${IK.info}<span>${t}</span></div>`;
+  const quePidio=(o,tit)=>{const n=o.items.reduce((a,x)=>a+x.q,0);return `<div style="border-radius:18px;border:1.5px solid #EBB896;background:#FFFFFF;padding:14px 16px 4px;box-shadow:0 2px 10px rgba(196,65,12,.06)"><div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px"><span style="font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#9A330A">${E(tit)}</span><span style="padding:4px 10px;border-radius:999px;background:#FDEBDF;color:#9A330A;font-size:13px;font-weight:800">${n} producto${n===1?'':'s'}</span></div>${o.items.map(x=>`<div style="display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid #F1E4DA"><span style="flex:0 0 46px;width:46px;height:46px;border-radius:14px;background:${x.q>1?'#C4410C':'#FDEBDF'};color:${x.q>1?'#FFFFFF':'#9A330A'};display:flex;align-items:center;justify-content:center;font:800 19px/1 inherit">${x.q}×</span><span style="flex:1 1 0%;min-width:0"><b style="display:block;font-size:17px;line-height:1.25;color:#1F1A17">${E(x.n)}</b>${x.o?`<span style="display:block;font-size:14px;color:#6B5E55;margin-top:2px">${E(x.o)}</span>`:''}${x.q>1?`<span style="display:block;font-size:13px;color:#6B5E55;margin-top:2px">${M(x.p)} c/u</span>`:''}</span><b style="flex:0 0 auto;font-size:16px;color:#1F1A17">${M(x.p*x.q)}</b></div>`).join('')}</div>`};
+  const pagaCon=o=>{const v=Number(String(S.t.vuelto||'').replace(',','.'))||0;return v>o.total?v:0};
+  const vueltoBox=(o,m)=>{const pc=pagaCon(o);if(!pc)return '';return `<div class="vto"><span>${m?'Lleva':'El motorizado lleva'} ${M(pc-o.total)} de sencillo para el vuelto<small style="display:block;margin-top:2px;font-size:13.5px;font-weight:600;opacity:.85">${m?'Cobras':'Cobra'} ${M(o.total)} y el cliente paga con un billete de ${M(pc)}</small></span></div>`};
+  const sumBox=(l,rows)=>`<div class="sum"><div class="lbl">${l}</div>${rows.map(x=>`<div class="li${x[2]?' t':''}"><span>${x[0]}</span><b>${x[1]}</b></div>`).join('')}</div>`;
+  const PA={efectivo:['Paga en efectivo','Cambió de idea: el motorizado le cobra todo y lleva el vuelto'],yape_negocio:['Paga todo al recibir con mi Yape','El motorizado muestra tu QR'],solo_delivery:['Me pagó productos, falta el delivery','El motorizado cobra el delivery con el QR de Pidemás'],pagado:['Cliente pagó todo, yo pago','Tú yapeas el delivery a Pidemás']};
+  const PAT={efectivo:'Paga en efectivo al recibir',yape_negocio:'Paga todo al recibir con tu Yape',solo_delivery:'Te pagó productos · falta el delivery',pagado:'Te pagó todo · tú pagas el delivery'};
   function pPedido(r,o){
-    const f={nuevo:0,prep:1,listo:2,asignado:2,local:2,camino:3,llegando:3,cobro:3,entregado:4}[o.est];
-    const items=`<div class="cd"><div class="lbl">Pedido</div>${o.items.map(x=>`<div class="ln"><span style="color:#1F1A17">${x.q} × ${E(x.n)}${x.o?' · '+E(x.o):''}</span><b>${M(x.p*x.q)}</b></div>`).join('')}<div class="ln"><span>Delivery y bolsa</span><b>${M(DEL+BOLSA-o.desc)}</b></div><div class="ln t"><span>Total</span><b>${M(o.total)}</b></div></div>`;
-    let b0=items;
-    if(o.pago==='yape'){b0+=`<div class="cd"><div class="lbl">1 · Coordina el pago</div><div class="hint">El cliente eligió Yape. El mensaje ya lleva tu número y tu QR.</div><button type="button" class="b g" data-a="pwa">${IC.wa}Coordinar por WhatsApp</button><div class="lbl" style="margin-top:4px">2 · ¿Cómo quedó el pago?</div><div class="opts">${Object.keys(PA).map(k=>`<button type="button" class="opt${S.p.pa===k?' on':''}" data-ppa="${k}"><b>${E(PA[k][0])}</b><span>${E(PA[k][1])}</span></button>`).join('')}</div></div>`}
-    b0+=`<div class="cd"><div class="lbl">¿En cuánto tiempo estará listo?</div><div class="pay" style="grid-template-columns:repeat(3,minmax(0,1fr))">${[10,20,30].map(m=>`<button type="button" class="${S.p.prep===m?'on':''}" data-pprep="${m}">${m} min</button>`).join('')}</div></div><button type="button" class="b o" data-a="paceptar"${o.pago==='yape'&&!S.p.pa?' disabled':''}>${o.pago==='yape'&&!S.p.pa?'Primero elige cómo quedó el pago':'Aceptar pedido'}</button><button type="button" class="b" style="color:#B42318" data-a="prechazar">No puedo atenderlo</button>`;
-    const b1=`<div class="hint">El cliente ve «Están preparando tu pedido» y el tiempo que elegiste. Pidemás ya busca un motorizado.</div><button type="button" class="b o" data-a="plisto">Pedido listo para recojo</button>`;
-    let b2='';
-    if(o.est==='listo')b2=`<div class="hint">Avisamos al motorizado más cercano y libre. Cuando llegue, te mostrará su código de recojo.</div><div class="vac" style="padding:16px">Esperando al motorizado…</div>`;
-    else if(o.est==='asignado')b2=`<div class="cd" style="flex-direction:row;align-items:center;gap:12px"><span class="ptile" style="width:44px;height:44px;border-radius:50%;background:#FFF4EC;color:#C4410C">${IC.moto}</span><span style="flex:1 1 0%;display:flex;flex-direction:column"><b>Carlos M. va a tu local</b><span style="font-size:13px;color:#6B5E55">Llega en unos 5 min</span></span></div>`;
-    else b2=`<div class="cd" style="align-items:center;text-align:center"><div class="lbl" style="margin:0">Código de recojo</div><div class="big4">${o.codR}</div><div class="hint">Compáralo con el que te muestra el motorizado. Entrega solo si coincide.</div></div><button type="button" class="b o" data-a="pentregar">El código coincide · entregué el pedido</button>`;
-    let b3=`<div class="hint">${o.est==='cobro'?'El motorizado está cobrando y entregando.':'Carlos va camino donde el cliente.'}</div>`;
-    if(o.est==='cobro'&&o.yapeEsp)b3=`<div class="cd" style="border:1.5px solid #C4410C"><b style="font-size:17px">¿Te llegó el Yape de ${M(o.cobra)}?</b><div class="hint">Revisa tu app de Yape. El motorizado espera tu respuesta.</div><div class="btns b2"><button type="button" class="b o" data-a="pyapesi">Sí, me llegó</button><button type="button" class="b" data-a="pyapeno">Todavía no</button></div></div>`;
-    const b4=`<div class="msgok">Pedido entregado ${o.t.entregado?'a las '+hora(o.t.entregado):''}. ${o.cal?'El cliente te calificó con '+o.cal+' ★.':''}</div><div class="hint">Mira «Mis pagos» para saber quién le debe a quién.</div><button type="button" class="b" data-pv="pagos">Ver Mis pagos</button>`;
-    const pa=o.pago==='efectivo'?'Efectivo al recibir':S.p.pa?PA[S.p.pa][0]:'Yape';
-    const body=`<div class="pas">${paso(0,f,'Aceptar el pedido','Aceptado · listo en '+o.prep+' min · '+E(pa),b0)}${paso(1,f,'Preparar','Listo para recojo',b1)}${paso(2,f,'Entregar al motorizado','Entregado a Carlos con código',b2)}${paso(3,f,'En camino al cliente','Cobrado y entregado',b3)}${paso(4,f,'Entregado','',b4)}</div>`;
-    return {head:top(E(o.code)+' · '+(o.pago==='efectivo'?'Efectivo':'Yape'),EST[o.est][1],back('pcerrar')),body,pag:'ped'};
+    const ef=o.pago==='efectivo',f=Math.min(etapaNeg(o),4),fin=o.est==='entregado',delv=DEL+BOLSA-o.desc;
+    const TIT=['Pedido nuevo','Coordina el pago','Prepara el pedido','Entrega al motorizado','Pedido entregado'];
+    const pc=pagaCon(o);
+    let b0=`<div class="amt"><div class="k">Total del pedido</div><div class="n">${M(o.total)}</div><div class="pill">${ef?'Paga en efectivo'+(pc?' con '+M(pc):''):'Paga con Yape'}</div></div>`+(ef?vueltoBox(o):'')+quePidio(o,'Qué pidió')+sumBox('Resumen',[['Cliente',E(S.t.nom)],['Entrega en',`<span style="font-weight:600">${E(S.t.dir)}</span>`],['Productos',M(o.sub)],['Delivery',M(delv)]]);
+    if(o.est==='nuevo')b0+=`<div><div class="lbl">¿En cuánto estará listo?</div><div class="grid4" style="grid-template-columns:repeat(3,minmax(0,1fr))">${[10,20,30].map(m=>`<button type="button" class="${S.p.prep===m&&!S.p.prog?'on':''}" data-pprep="${m}">${m} min</button>`).join('')}</div><div class="opts" style="margin-top:8px"><button type="button" class="opt${S.p.prog?' on':''}" data-a="pprog"><b>Programar entrega</b><span>${S.p.prog?'Mañana a las 12:30 p. m. · te avisamos 30 min antes':'Elige fecha y hora · te avisamos 30 min antes a ti, a Pidemás y al cliente'}</span></button></div></div>`;
+    if(S.t.nota)b0+=nota('<b>Nota del cliente:</b> '+E(S.t.nota));
+    let b1='';
+    if(ef)b1=`<div class="st ok">${E(S.t.nom)} paga en <b>efectivo</b> al recibir: el motorizado le cobra ${M(o.total)}.</div>`+nota('Pidemás te paga tus productos ('+M(o.sub)+') después. Lo ves en «Pagos con Pidemás».');
+    else{const sel=S.p.pa||'';b1=nota(E(S.t.nom)+' eligió pagar con <b>Yape</b> y coordinar contigo. Escríbele: el mensaje ya lleva el total y tu Yape.')+`<button type="button" class="b g" data-a="pwa">${IC.wa}Coordinar por WhatsApp</button><div><div class="lbl">¿Cómo quedó el pago?</div><div class="opts">${Object.keys(PA).map(k=>`<button type="button" class="opt${sel===k?' on':''}" data-ppa="${k}"><b>${E(PA[k][0])}</b><span>${E(PA[k][1])}</span></button>`+(k==='efectivo'&&sel==='efectivo'?`<div class="fld" style="margin:-4px 0 4px;padding:10px 14px 14px;border:1.5px solid #C4410C;border-top:0;border-radius:0 0 14px 14px;background:#FFF4EC"><label>¿Con cuánto paga? (para el vuelto)</label><input inputmode="decimal" data-in="vuelto" value="${E(S.t.vuelto)}" placeholder="Total ${M(o.total)}"></div>`:'')).join('')}</div></div>`}
+    const b2=`<div class="amt"><div class="k">Debe estar listo en</div><div class="n">${o.prep} min</div><div class="pill">Le dijimos al cliente aprox. ${hora((o.t.aceptado||Date.now())+o.prep*60000)}</div></div>`+quePidio(o,'Qué preparar')+nota('Pidemás está asignando un motorizado.');
+    let b3='';
+    if(o.est==='listo')b3=nota('Avisamos al motorizado más cercano y libre. Cuando llegue, te mostrará su código de recojo.')+`<div class="vac" style="padding:16px">Esperando al motorizado…</div>`;
+    else if(o.est==='asignado')b3=`<div class="who"><span class="av r">C</span><div style="min-width:0"><div class="wn">Carlos M. va a tu local</div><div class="ws">Llega en unos 5 min</div></div></div>`;
+    else b3=`<div class="amt"><div class="k">Código de recojo</div><div class="n" style="letter-spacing:.12em">${o.codR}</div><div class="pill">Compáralo con el del motorizado</div></div>`+nota('Entrega el pedido solo si el código coincide.');
+    const L=[['Aceptar el pedido','Aceptado · listo en '+o.prep+' min',b0],['Coordinar el pago',ef?PAT.efectivo:PAT[S.p.pa]||'Pago coordinado',b1,'Se muestra al aceptar el pedido'],['Preparar el pedido','Listo para recojo',b2,'Se muestra cuando coordines el pago'],['Entregar al motorizado','Entregado a Carlos con código',b3,'Se muestra cuando el pedido esté listo']];
+    let body=pasos(L,f);
+    if(f>=4){body+=`<div class="fin"><span class="ic"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div class="t">${fin?'Pedido entregado':'En camino al cliente'}</div><div class="s">${fin?'Entregado a las '+hora(o.t.entregado)+(o.cal?' · el cliente te calificó con '+o.cal+' ★':''):'Carlos lleva el pedido. Lo ves en vivo.'}</div></div>`;
+      if(o.est==='cobro'&&o.yapeEsp)body+=`<div class="cd" style="border:1.5px solid #C4410C"><b style="font-size:17px">¿Te llegó el Yape de ${M(o.cobra)}?</b><div class="hint">Revisa tu app de Yape. El motorizado espera tu respuesta.</div><div class="btns b2"><button type="button" class="b o" data-a="pyapesi">Sí, me llegó</button><button type="button" class="b" data-a="pyapeno">Todavía no</button></div></div>`;
+      if(fin)body+=`<button type="button" class="b" data-pv="pagos">Ver Pagos con Pidemás</button>`}
+    let foot='';
+    if(o.est==='nuevo')foot=desliza('paceptar','Aceptar pedido')+`<div class="alt"><button type="button" class="mal" data-a="prechazar">No puedo atender este pedido</button></div>`;
+    else if(o.est==='pago')foot=desliza('pconfpago','Confirmar y enviar a Pidemás',0,!S.p.pa||(S.p.pa==='efectivo'&&false),S.p.pa?'':'Elige cómo quedó el pago para continuar');
+    else if(o.est==='prep')foot=desliza('plisto','Pedido listo',1);
+    else if(o.est==='local')foot=desliza('pentregar','El código coincide · entregué el pedido',1);
+    return {head:topPasos('Pedido '+o.code,f>=4?(fin?'Entregado':'En camino'):TIT[f],f>=4?'':'Paso '+(f+1)+' de 4',4,f,'pcerrar'),body,foot,pag:'ped'};
   }
+  function pPerfil(r){const tl=(a,ic,b,sm)=>`<button type="button" class="tl" ${a}><span class="ic">${ic}</span><span class="tx"><b>${b}</b><span>${sm}</span></span>${IK.chev.replace('class="chev"','style="transform:rotate(-90deg)"')}</button>`;
+    return `<div class="cd" style="padding:0;overflow:hidden"><div style="height:96px;background:#FDEBDF;display:flex;align-items:center;justify-content:center;color:#9A330A;font-size:14px;font-weight:700">Tu portada</div><div style="display:flex;align-items:flex-end;gap:12px;padding:0 14px 14px;margin-top:-34px">${tile(r.ic).replace('class="ptile" style="','class="ptile" style="flex:0 0 72px;width:72px;height:72px;border-radius:18px;border:3px solid #fff;')}<span style="display:flex;flex-direction:column;gap:4px;min-width:0;padding-bottom:4px"><b style="font-size:18px">${E(r.neg)}</b><span class="pl g" style="align-self:flex-start">Visible en la tienda</span></span></div></div>
+      <div class="cd"><div class="lbl" style="margin:0">Enlace corto</div><div class="li"><span>Tu enlace</span><b style="color:#C4410C;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:60%">${E(enlace(r))}</b></div><div class="hint" style="text-align:left">Todo junto, sin espacios ni guiones. Se verifica mientras lo escribes.</div><div class="li"><span>Tiempo de entrega</span><b>${E(r.time)}</b></div><div class="li"><span>Horario</span><b>Lun a sáb · 9 a. m. – 9:30 p. m.</b></div></div>
+      <div class="kick" style="margin:4px 2px 0;color:#6B5E55">Cobros y pagos</div>${tl('data-pv="qr"',IC.qr,'Mi Yape (QR)','Listo para cobrar')}${tl('data-pv="pagos"',IC.wallet,'Pagos con Pidemás','Lo que te debe y lo que le debes')}
+      <div class="kick" style="margin:4px 2px 0;color:#6B5E55">Tu negocio</div>${tl('data-pv="rep"',IC.chart,'Reportes','Ventas y tiempos')}${tl('data-pv="cal"',IC.star,'Calificaciones',S.cal.length?'★ '+(S.cal.reduce((a,c)=>a+c.n,0)/S.cal.length).toFixed(1)+' de 5':'Lo que opinan tus clientes')}${tl('data-a="pguia"',IC.help,'Guía de uso','Paso a paso')}`}
   function pProductos(){return `<div class="hint">Apaga lo que se terminó: desaparece de tu tienda al instante. En la app real también cambias precios, fotos, opciones, stock y descartables.</div><div class="cd">${S.prods.map(p=>`<div class="it" style="align-items:center">${tile(p.ic).replace('class="ptile"','class="ptile" style="width:44px;height:44px;border-radius:12px;background:'+tono(p.ic)[0]+';color:'+tono(p.ic)[1]+'"')}<span class="tx"><b>${E(p.n)}</b><span>${E(p.cat)} · ${M(p.p)}</span></span><button type="button" class="sw${p.on?' on':''}" data-ptog="${p.id}" aria-pressed="${p.on}" style="width:auto"><i aria-hidden="true"></i><span style="position:absolute;width:1px;height:1px;overflow:hidden">${p.on?'Disponible':'Agotado'}</span></button></div>`).join('')}</div>`}
-  function pPerfil(r){return `<div class="cd" style="flex-direction:row;align-items:center;gap:12px">${tile(r.ic).replace('class="ptile" style="','class="ptile" style="flex:0 0 56px;width:56px;height:56px;border-radius:16px;')}<span style="display:flex;flex-direction:column;min-width:0"><b style="font-size:17px">${E(r.neg)}</b><span style="font-size:14px;color:#6B5E55">${E(r.sub)} · Piura</span></span></div><div class="cd"><div class="lbl">Tu tienda</div><div class="li"><span>Enlace</span><b style="color:#C4410C;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:60%">${E(enlace(r))}</b></div><div class="btns b2"><button type="button" class="b" data-a="pcopiar">${IC.copy||''}Copiar enlace</button><button type="button" class="b g" data-a="pcompartir">${IC.wa}Compartir</button></div><div class="li"><span>Tiempo de entrega</span><b>${E(r.time)}</b></div><div class="li"><span>Horario</span><b>Lun a sáb · 9 a. m. – 9:30 p. m.</b></div></div><div class="lbl2">Herramientas</div>${herr()}`}
   function pHerr(r,k){const h0=(t,body)=>({head:top(r.neg,t,back('pcerrar')),body,pag:'h'+k});
     if(k==='pausa')return h0('Pausar pedidos',(pausado()?`<div class="cd" style="align-items:center"><span class="hint">Estás en pausa hasta</span><b style="font-size:28px">${hora(S.pausa)}</b><button type="button" class="b o" data-ppz="0">Reanudar ahora</button></div><div class="hint">O alarga la pausa:</div>`:`<div class="hint">Mientras estés en pausa, tu tienda aparece «En pausa» y nadie puede pedir. Vuelve sola a la hora que elijas.</div>`)+`<div class="pay" style="grid-template-columns:repeat(3,minmax(0,1fr))">${[[15,'15 min'],[30,'30 min'],[60,'1 hora']].map(x=>`<button type="button" data-ppz="${x[0]}">${x[1]}</button>`).join('')}</div>`);
     if(k==='agot')return h0('Agotados',pProductos());
-    if(k==='pagos'){const c=S.cuentas;return h0('Mis pagos',`<div class="cd"><div class="li"><span>Pidemás te debe</span><b style="font-size:18px">${M(c.debe)}</b></div><div class="hint">Productos de pedidos que el cliente pagó en efectivo al motorizado.</div></div><div class="cd"><div class="li"><span>Tú le debes a Pidemás</span><b style="font-size:18px">${M(c.debes)}</b></div><div class="hint">Delivery de pedidos que el cliente te pagó a ti con tu Yape.</div></div>${S.entregados?'':'<div class="hint">Entrega un pedido de la demo y mira cómo se arman tus cuentas.</div>'}`)}
+    if(k==='pagos'){const c=S.cuentas;return h0('Pagos con Pidemás',`<div class="cd"><div class="li"><span>Pidemás te debe</span><b style="font-size:18px">${M(c.debe)}</b></div><div class="hint">Productos de pedidos que el cliente pagó en efectivo al motorizado.</div></div><div class="cd"><div class="li"><span>Tú le debes a Pidemás</span><b style="font-size:18px">${M(c.debes)}</b></div><div class="hint">Delivery de pedidos que el cliente te pagó a ti con tu Yape.</div></div><div class="cd"><div class="lbl">Pagos que te hizo Pidemás</div><div class="hint" style="text-align:left">Cuando Pidemás te pague en efectivo o por Yape, aparece aquí y tocas «Lo recibí» para que quede constancia.</div></div>${S.entregados?'':'<div class="hint">Entrega un pedido de la demo y mira cómo se arman tus cuentas.</div>'}`)}
     if(k==='rep'){const tp=S.tiempos.length?Math.round(S.tiempos.reduce((a,b)=>a+b,0)/S.tiempos.length):0;return h0('Reportes',`<div class="cols2"><div class="kp"><span>Ventas de hoy</span><b>${M(S.ventas)}</b></div><div class="kp"><span>Pedidos</span><b>${S.entregados}</b></div></div><div class="cd"><div class="li"><span>Ticket promedio</span><b>${M(S.entregados?S.ventas/S.entregados:0)}</b></div><div class="li"><span>Tiempo de la demo</span><b>${tp?Math.floor(tp/60)+' min '+tp%60+' s':'—'}</b></div><div class="li"><span>Más pedido</span><b>${E(S.top||'—')}</b></div></div>`)}
     if(k==='cal')return h0('Calificaciones',S.cal.length?S.cal.map(c=>`<div class="cd"><b style="color:#E8A27A;font-size:18px">${'★'.repeat(c.n)}<span style="color:#D9CCC3">${'★'.repeat(5-c.n)}</span></b><span style="font-size:15px">${E(c.c||'Sin comentario')}</span><span class="hint">${E(S.t.nom)} · hoy</span></div>`).join(''):'<div class="vac">Cuando tus clientes califiquen sus pedidos, las verás aquí.</div>');
     if(k==='qr')return h0('Mi Yape (QR)',`<div class="cd" style="align-items:center;text-align:center"><div class="qrb">${QR}</div><b>${E(r.neg)}</b><span class="hint">El motorizado le muestra este QR al cliente para que te pague directo a ti.</span></div>`);
     S.p.v=null;return vP();
   }
 
-  /* ================= MOTORIZADO ================= */
+  /* ===== App del motorizado: igual que la app actual ===== */
+  const mpv=(pg,t)=>{if(!pg)return '';const d=Math.round((pg-t)*100)/100;return d<0?`<div class="vto bad"><span>Le faltan</span><b>${M(-d)}</b></div>`:`<div class="vto"><span>${d>0?'Su vuelto':'Paga exacto'}</span><b>${d>0?M(d):'Sin vuelto'}</b></div>`};
+  const etapaMoto=o=>{const pa=o.pago==='efectivo'?'efectivo':S.p.pa||'yape_negocio';return ({listo:0,asignado:0,local:1,camino:2,llegando:3,cobro:(pa==='yape_negocio'&&!o.yapeOk)?3:4,entregado:5})[o.est]};
   function vM(){
     const r=R();const o=S.ord;
     if(!r)return {head:'',body:`<div class="vac2"><span class="ptile">${IC.moto}</span><b>App del motorizado</b><span>Aquí verás cómo el motorizado de Pidemás recoge y entrega tu pedido.</span></div>`};
-    const nuevo=o&&o.est==='listo';
-    const nav='';const _nv=`<nav class="nv" aria-label="Menú del motorizado">${[['inicio','Inicio',IC.home],['caja','Caja',IC.cash]].map(x=>`<button type="button" data-mt="${x[0]}" class="${S.m.tab===x[0]&&!S.m.v?'on':''}"><span class="i">${x[2]}</span>${x[1]}${x[0]==='inicio'&&nuevo?'<span class="bd" style="top:2px;right:calc(50% - 26px)">1</span>':''}</button>`).join('')}</nav>`;
-    if(S.m.v==='ped'&&o&&!['nuevo','prep'].includes(o.est))return mPedido(r,o);
-    if(S.m.tab==='caja')return {head:top('Efectivo que llevas','Mi caja'),body:`<div class="amt"><div class="k">Saldo en caja</div><div class="n">${M(S.m.caja)}</div><div class="pill">Por entregar a Pidemás</div></div><div class="cd"><div class="lbl">Movimientos</div>${S.m.movs.length?S.m.movs.map(x=>`<div class="li"><span>${E(x[0])}</span><b>${M(x[1])}</b></div>`).join(''):'<div class="hint">Cuando cobres en efectivo, se suma solo aquí.</div>'}</div>`,nav,pag:'caja'};
-    const head=`<div class="hd row"><span style="display:flex;flex-direction:column"><span style="font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#6B5E55">Motorizado Pidemás</span><b style="font-size:20px">Hola, Carlos</b></span><button type="button" class="swb${S.m.disp?' on':''}" data-a="mdisp"><i></i>${S.m.disp?'Disponible':'En descanso'}</button></div>`;
-    let h=`<div class="cols2"><div class="kp"><span>Estado</span><b>${S.m.disp?'Activo':'Descanso'}</b></div><div class="kp"><span>Entregas hoy</span><b>${S.entregados}</b></div></div><div class="lbl2">Pedidos</div>`;
-    if(!o||['nuevo','prep'].includes(o.est))h+=`<div class="vac">${o?'El negocio está preparando un pedido. Te avisamos cuando esté listo para recoger.':'Sin pedidos por ahora. Te avisamos con sonido cuando te asignen uno.'}</div>`;
-    else if(o.est==='entregado')h+=`<div class="ocard"><span class="r1"><b>${E(o.code)}</b><span class="tg on">Entregado</span></span><span class="r2">${E(r.neg)} → ${E(S.t.dir)}</span></div>`;
-    else h+=`<button type="button" class="ocard${nuevo?' a':''}" data-a="mver"><span class="r1"><b>${nuevo?'Pedido nuevo para ti':E(o.code)}</b><b>${M(o.total)}</b></span><span class="r2">Recoge en ${E(r.neg)} · entrega en ${E(S.t.dir)}</span><span class="r1"><span class="tg ${nuevo?'n':'w'}">${nuevo?'Nuevo · 2.1 km':E(EST[o.est][1])}</span><span style="font-size:13px;color:#6B5E55">${o.pago==='efectivo'?'Cobra en efectivo':'Yape'}</span></span>${nuevo?'<span class="b o" style="height:44px">Ver y aceptar</span>':''}</button>`;
-    return {head,body:h,nav,pag:'mini'};
+    const nuevo=o&&o.est==='listo',vis=o&&!['nuevo','pago','prep'].includes(o.est);
+    const nav=`<nav class="nv" aria-label="Menú del motorizado">${[['inicio','Inicio',IC.home],['pedidos','Pedidos',IC.box],['caja','Caja',IC.cash],['billetera','Billetera',IC.wallet],['perfil','Perfil',IC.user]].map(x=>`<button type="button" ${x[0]==='inicio'||x[0]==='caja'?`data-mt="${x[0]}"`:`data-a="mfake" data-msg="${x[0]==='billetera'?'En la app real ve su sueldo, boletas y contrato.':x[0]==='perfil'?'En la app real edita sus datos y su foto.':'En la app real ve todos sus pedidos del día.'}"`} class="${S.m.tab===x[0]&&!S.m.v?'on':''}"><span class="i">${x[2]}</span>${x[1]}${x[0]==='inicio'&&nuevo?'<span class="bd" style="top:2px;right:calc(50% - 26px)">1</span>':''}</button>`).join('')}</nav>`;
+    if(S.m.v==='ped'&&vis)return mPedido(r,o);
+    if(S.m.tab==='caja')return {head:top('Efectivo que llevas','Mi caja'),body:`<div class="amt"><div class="k">Saldo en caja</div><div class="n">${M(S.m.caja)}</div><div class="pill">Por entregar a Pidemás</div></div><div class="cd"><div class="lbl">Movimientos</div>${S.m.movs.length?S.m.movs.map(x=>`<div class="li"><span>${E(x[0])}</span><b>${M(x[1])}</b></div>`).join(''):'<div class="hint">Cuando cobres en efectivo, se suma solo aquí. El vuelto sale de tu caja.</div>'}</div>`,nav,pag:'caja'};
+    let h=`<div class="dsp${S.m.disp?'':' off'}"><span class="pt"></span><span style="flex:1 1 0%;display:flex;flex-direction:column;min-width:0"><b style="font-size:17px">${S.m.disp?'Disponible para pedidos':'En descanso'}</b><span style="font-size:14px;color:#6B5E55">${S.m.disp?'Te pueden asignar pedidos ahora':'No te asignan pedidos'}</span></span><button type="button" class="bt" style="flex:0 0 auto;width:auto;height:44px;padding:0 16px" data-a="mdisp">${S.m.disp?'Descanso':'Volver'}</button></div>`;
+    if(!vis)h+=`<div class="vac">${o&&o.est!=='entregado'?'El negocio está preparando un pedido. Te avisamos cuando esté listo para recoger.':o?'Entregaste el pedido. ¡Buen trabajo!':'Sin pedidos por ahora. Te avisamos con sonido cuando te asignen uno.'}</div>`;
+    else if(o.est==='entregado')h+=`<div class="kick" style="margin:4px 2px 0">Entregado</div><div class="oc"><span style="display:flex;justify-content:space-between"><b>${E(o.code)}</b><span class="pl g">Entregado</span></span><span style="font-size:14px;color:#6B5E55">${E(r.neg)} → ${E(S.t.dir)}</span></div>`;
+    else{const e=etapaMoto(o),pa=o.pago==='efectivo'?'efectivo':S.p.pa||'yape_negocio',cob=pa==='pagado'?'Ya pagado':pa==='solo_delivery'?'Cobra el delivery':'Cobra al cliente';
+      h+=`<div class="kick" style="margin:4px 2px 0">${nuevo?'Pedido nuevo':'Pedido en curso'}</div><button type="button" class="oc${nuevo?' a':''}" data-a="mver">
+        <span style="display:flex;align-items:center;justify-content:space-between;gap:8px">${pillPago(r.neg)}<b style="font-size:20px">${M(pa==='pagado'?0:pa==='solo_delivery'?DEL+BOLSA-o.desc:o.total)}</b></span>
+        <span style="display:flex;flex-direction:column;gap:2px"><small style="font-size:13px;font-weight:700;color:#6B5E55">${E(o.code)} · ${E(cob)}</small><b style="font-size:18px">${E(S.t.nom)}</b><span style="font-size:15px;color:#6B5E55">${E(S.t.dir)}</span></span>
+        ${etapasBar(['Al local','Recoger','Llevar','Cobrar','Entregar'],e,false)}
+        ${nuevo?'<span class="b o" style="height:48px">Ver y aceptar</span>':`<span style="display:flex;align-items:center;gap:10px;border-top:1px solid #F1E4DA;padding-top:10px"><span style="flex:0 0 40px;width:40px;height:40px;border-radius:50%;background:#F3ECE6;color:#6B5E55;display:flex;align-items:center;justify-content:center;font-weight:800">${E(iniciales(S.t.nom).charAt(0))}</span><span style="flex:1;display:flex;flex-direction:column"><b>${E(S.t.nom)}</b><small style="color:#6B5E55">Cliente</small></span></span>`}</button>`}
+    h+=`<div class="two"><button type="button" class="mt" data-a="mfake" data-msg="En la app real abre su billetera con el sueldo del día a día."><span>Sueldo acumulado</span><b>${M(S.entregados*0+42.5)}</b><small>Abrir billetera</small></button><button type="button" class="mt" data-mt="caja"><span>Saldo en caja</span><b>${M(S.m.caja)}</b><small>Por entregar a Pidemás</small></button></div>`;
+    return {head:hdInicio('C','Carlos','m'),body:h,nav,pag:'mini'};
   }
   function mPedido(r,o){
-    const f={listo:0,asignado:1,local:1,camino:2,llegando:2,cobro:3,entregado:4}[o.est];
-    const b0=`<div class="mapa" aria-hidden="true"><i></i><i></i><span class="pb2">${IC.home}</span><span class="pa">${IC.store}</span><span class="mt" style="left:44%;top:70%">${IC.moto}</span></div><div class="cd"><div class="li"><span>Recoger en</span><b>${E(r.neg)}</b></div><div class="li"><span>Entregar en</span><b style="text-align:right">${E(S.t.dir)}</b></div><div class="li"><span>Cobro</span><b>${o.pago==='efectivo'?'Efectivo · '+M(o.total):'Yape'}</b></div></div><button type="button" class="b o" data-a="maceptar">Aceptar pedido</button>`;
-    const b1=o.est==='asignado'?`<div class="hint">Ve al local. Al llegar, avisa con el botón.</div><button type="button" class="b o" data-a="mlocal">Llegué al local</button>`:`<div class="cd" style="align-items:center;text-align:center"><div class="lbl" style="margin:0">Tu código de recojo</div><div class="big4">${o.codR}</div><div class="hint">Muéstraselo al negocio. Te entrega el pedido cuando lo compare.</div></div><div class="vac" style="padding:14px">Esperando que el negocio te entregue el pedido…</div>`;
-    const b2=o.est==='camino'?`<div class="cd"><div class="li"><span>Cliente</span><b>${E(S.t.nom)}</b></div><div class="li"><span>Dirección</span><b style="text-align:right">${E(S.t.dir)}</b></div><div class="li"><span>Referencia</span><b style="text-align:right">${E(S.t.ref)}</b></div></div><div class="btns b2"><button type="button" class="b" data-a="mfake" data-msg="En la app real llamas al cliente.">${IC.phone}Llamar</button><button type="button" class="b g" data-a="mfake" data-msg="En la app real abre WhatsApp con «Estoy llegando».">${IC.wa}WhatsApp</button></div><button type="button" class="b o" data-a="mllegue">Llegué donde el cliente</button>`:`<div class="hint">Avisamos al cliente que ya llegaste.</div><button type="button" class="b o" data-a="mcobrar">Cobrar y entregar</button>`;
-    let b3='';const pa=o.pago==='efectivo'?'efectivo':S.p.pa||'yape_negocio';
-    if(pa==='efectivo'){const pg=Number(String(S.t.vuelto).replace(',','.'))||o.total;b3=`<div class="cd"><div class="li"><span>Cobra en efectivo</span><b style="font-size:20px">${M(o.total)}</b></div><div class="li"><span>El cliente paga con</span><b>${M(pg)}</b></div><div class="li"><span>Su vuelto</span><b style="color:#15803D">${M(Math.max(0,pg-o.total))}</b></div></div>`}
-    else if(pa==='yape_negocio')b3=o.yapeOk?`<div class="msgok">El negocio confirmó que le llegó el Yape.</div>`:`<div class="cd" style="align-items:center;text-align:center"><div class="lbl" style="margin:0">QR de ${E(r.neg)}</div><div class="qrb">${QR}</div><div class="hint">El cliente paga ${M(o.total)} a este QR. El negocio confirma y te llega al instante.</div></div>${o.yapeEsp?'<div class="vac" style="padding:14px">Esperando que el negocio confirme…</div>':'<button type="button" class="b o" data-a="myape">El cliente ya yapeó</button>'}`;
-    else if(pa==='solo_delivery')b3=`<div class="cd"><div class="li"><span>Cobra solo el delivery</span><b style="font-size:20px">${M(DEL+BOLSA-o.desc)}</b></div></div>`;
-    else b3=`<div class="msgok">El cliente ya pagó todo al negocio. No cobras nada.</div>`;
-    const listoCobro=pa!=='yape_negocio'||o.yapeOk;
-    if(listoCobro)b3+=`<div class="lbl" style="margin-top:4px">Código del cliente</div><div class="hint">Pídele su código de entrega (lo ve en su app).</div><div class="pin4">${[0,1,2,3].map(i=>`<input inputmode="numeric" maxlength="1" aria-label="Dígito ${i+1}" value="${E(S.m.cod[i])}" data-in="mc${i}">`).join('')}</div><button type="button" class="b o" data-a="mentregar">Entregar pedido</button><button type="button" class="lnk" data-a="mcodigo" style="align-self:center">Usar el código del cliente (demo)</button>`;
-    const b4=`<div class="msgok">¡Entregado!</div>`;
-    const body=`<div class="pas">${paso(0,f,'Aceptar','Aceptado',b0)}${paso(1,f,'Recoger en el local','Recogido con código '+o.codR,b1)}${paso(2,f,'Ir donde el cliente','Llegaste',b2)}${paso(3,f,'Cobrar y entregar','Entregado con el código del cliente',b3)}${paso(4,f,'Listo','',b4)}</div>`;
-    return {head:top(o.code+' · '+r.neg,EST[o.est][1],back('mcerrar')),body,pag:'mped'};
+    const f=Math.min(etapaMoto(o),4),fin=o.est==='entregado',pa=o.pago==='efectivo'?'efectivo':S.p.pa||'yape_negocio',delv=DEL+BOLSA-o.desc;
+    const cobra=pa==='pagado'?0:pa==='solo_delivery'?delv:o.total;
+    const botones=(dir)=>`<div class="btns" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px"><button type="button" class="b o" style="height:48px" data-a="mfake" data-msg="En la app real abre Google Maps hacia ${E(dir)}.">Ir</button><button type="button" class="b" style="height:48px" data-a="mfake" data-msg="En la app real llama por teléfono.">Llamar</button><button type="button" class="b g" style="height:48px" data-a="mfake" data-msg="En la app real abre WhatsApp.">WhatsApp</button></div>`;
+    const dirL=(d,ref)=>`<div style="display:flex;gap:10px;align-items:flex-start">${IK.pin}<span style="display:flex;flex-direction:column"><b style="font-size:17px">${E(d)}</b>${ref?`<span style="font-size:14px;color:#6B5E55">Ref.: ${E(ref)}</span>`:''}</span></div>`;
+    const PL={efectivo:['El cliente','Efectivo al motorizado','Motorizado'],yape_negocio:['El cliente','Yape del negocio','Al entregar'],solo_delivery:['El cliente','Yape de Pidemás','Motorizado'],pagado:['El negocio','Yape a Pidemás','Ya pagado']}[pa];
+    const b0=`<div class="who"><span class="av">${E(r.neg.charAt(0))}</span><div style="min-width:0"><div class="wn">${E(r.neg)}</div><div class="ws">Recojo aquí</div></div></div>${dirL('Av. Grau 1234, Piura')}${botones('el local')}<div class="st ok">El pedido está listo para recoger</div>${pa==='efectivo'?vueltoBox(o,1):''}${sumBox('Pago del delivery',[['Lo paga',PL[0]],['Forma',PL[1]],['Lo cobra',PL[2]]])}${cobra?nota('Cobras '+M(cobra)+' al cliente ('+(pa==='efectivo'?'Efectivo':'Yape')+').'):nota('No cobras nada al cliente.')}${o.est==='listo'?nota('Al aceptar verás el código de recojo y los datos del cliente.'):''}`;
+    const b1=`<div class="amt"><div class="k">Tu código de recojo</div><div class="n" style="letter-spacing:.12em">${o.codR}</div><div class="pill">Muéstraselo al negocio</div></div>`+quePidio(o,'Qué recoges')+`<div class="vac" style="padding:14px">Esperando que el negocio te entregue el pedido…</div>`;
+    const MR=['Ya recogí tu pedido, voy en camino','Llego en unos 5 minutos','Ya llegué, estoy afuera','No encuentro la dirección','Hay tráfico, me demoro un poco'];
+    const b2=`<div class="who"><span class="av">${E(S.t.nom.charAt(0))}</span><div style="min-width:0"><div class="wn">${E(S.t.nom)}</div><div class="ws">Cliente · entrega aquí</div></div></div>${dirL(S.t.dir,S.t.ref)}${botones('el cliente')}<div class="lbl">Mensajes rápidos al cliente</div><div class="opts">${MR.map(t=>`<button type="button" class="opt" data-a="mfake" data-msg="En la app real se envía por WhatsApp: «${E(t)}»." style="flex-direction:row;align-items:center;gap:10px">${IK.msg}<b style="font-size:15px">${E(t)}</b></button>`).join('')}</div>`;
+    let b3='';
+    if(pa==='efectivo'){const pg=Number(String(S.t.mpaga||'').replace(',','.'))||pagaCon(o)||0,d=pg?Math.round((pg-o.total)*100)/100:null;
+      b3=`<div class="amt"><div class="k">Cobro al cliente</div><div class="n">${M(o.total)}</div><div class="pill">Efectivo</div></div><div class="fld"><label>¿Con cuánto paga? (para el vuelto)</label><input inputmode="decimal" data-in="mpaga" value="${E(pg?pg:'')}" placeholder="Total ${M(o.total)}"></div><div data-mpv>${mpv(pg,o.total)}</div>`+nota('El vuelto sale de tu caja.')}
+    else if(pa==='yape_negocio')b3=`<div class="amt"><div class="k">Cobro al cliente</div><div class="n">${M(o.total)}</div><div class="pill">Yape de ${E(r.neg)}</div></div>`+(o.est==='cobro'?`<div class="cd" style="align-items:center;text-align:center"><div class="lbl" style="margin:0">QR de ${E(r.neg)}</div><div class="qrb">${QR}</div><div class="hint">Toca el QR para verlo en grande. El negocio confirma en su app cuando le llega.</div></div>${o.yapeEsp?'<div class="vac" style="padding:14px">Esperando que el negocio confirme…</div>':''}`:nota('Al tocar «Cobrar» le muestras el QR del negocio.'));
+    else if(pa==='solo_delivery')b3=`<div class="amt"><div class="k">Cobra solo el delivery</div><div class="n">${M(delv)}</div><div class="pill">Yape de Pidemás</div></div>`;
+    else b3=`<div class="st ok">El cliente ya pagó todo al negocio. No cobras nada.</div>`;
+    const b4=`<div class="lbl">Código del cliente</div>`+nota('Pídele su código de entrega (lo ve en su app).')+`<div class="pin4">${[0,1,2,3].map(i=>`<input inputmode="numeric" maxlength="1" aria-label="Dígito ${i+1}" value="${E(S.m.cod[i])}" data-in="mc${i}">`).join('')}</div><button type="button" class="lnk" data-a="mcodigo" style="align-self:center;background:none;border:0;color:#C4410C;font-weight:800;cursor:pointer">Usar el código del cliente (demo)</button>`;
+    const L=[['Ir al local',r.neg+' · Av. Grau 1234, Piura',b0],['Recoger con código','Código '+o.codR+' · pedido recogido',b1,'Se muestra al llegar al local'],['Llevar al cliente',S.t.nom+' · '+S.t.dir,b2,'Se muestra cuando recojas el pedido'],['Cobrar',cobra?'Cobraste '+M(cobra):'Sin cobro',b3,'Se muestra al llegar donde el cliente'],['Confirmar entrega','Entregado con el código del cliente',b4,'Se muestra después de cobrar']];
+    let body=pasos(L,fin?5:f);
+    if(fin)body+=`<div class="fin"><span class="ic"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div class="t">¡Pedido entregado!</div><div class="s">${pa==='efectivo'?'Se sumó '+M(o.total)+' a tu caja.':'Buen trabajo.'}</div></div>`;
+    let foot='';const TIT=['Ve al local','Recoge el pedido','Lleva el pedido','Cobra al cliente','Confirma la entrega'];
+    if(o.est==='listo')foot=desliza('maceptar','Aceptar pedido')+`<div class="alt"><button type="button" class="mal" data-a="mfake" data-msg="En la app real Pidemás se lo asigna a otro motorizado.">Rechazar pedido</button></div>`;
+    else if(o.est==='asignado')foot=desliza('mlocal','Llegué al local');
+    else if(o.est==='camino')foot=desliza('mllegue','Llegué donde el cliente');
+    else if(o.est==='llegando')foot=desliza('mcobrar',pa==='yape_negocio'?'Mostrar el QR al cliente':cobra?'Ya cobré '+M(cobra):'Continuar',1);
+    else if(o.est==='cobro'&&pa==='yape_negocio'&&!o.yapeOk&&!o.yapeEsp)foot=desliza('myape','El cliente ya yapeó',1);
+    else if(o.est==='cobro'&&f===4)foot=desliza('mentregar','Entregar pedido',1);
+    return {head:topPasos('Pedido '+o.code,fin?'Entregado':o.est==='listo'?'Pedido nuevo':TIT[f],fin?'':o.est==='listo'?'Nuevo':'Paso '+(f+1)+' de 5',5,fin?5:f,'mcerrar'),body,foot,pag:'mped'};
   }
 
   /* ---------- acciones ---------- */
@@ -1388,7 +1461,8 @@ const QR='<svg width="100%" height="100%" viewBox="-2 -2 29 29" role="img" aria-
     S.cart=[];S.p.pa=t.pago==='yape'&&t.ymodo==='moto'?'yape_negocio':null;S.t.modal=true;S.m.cod=['','','',''];todo();sonar('p');avisoRol('p')}
   function avisoRol(k){aviso(k,k==='p'?'¡Pedido nuevo! Ábrelo y acéptalo.':k==='m'?'Pedido nuevo para recoger.':'Tu pedido avanzó.')}
   const A={
-    aceptar(){const o=S.ord;if(!o||o.est!=='nuevo')return;if(o.pago==='yape'&&!S.p.pa)S.p.pa='yape_negocio';o.est='prep';o.prep=S.p.prep;o.t.aceptado=Date.now();aviso('p','Pedido aceptado. El cliente ya lo sabe.')},
+    aceptar(){const o=S.ord;if(!o||o.est!=='nuevo')return;o.prep=S.p.prep;o.t.aceptado=Date.now();if(o.pago==='yape'){o.est='pago';aviso('p','Aceptado. Ahora coordina el pago con el cliente.');return}o.est='prep';aviso('p','Pedido aceptado. El cliente ya lo sabe.')},
+    confPago(){const o=S.ord;if(!o||o.est!=='pago'||!S.p.pa)return;o.est='prep';aviso('p','Pago coordinado. A preparar el pedido.')},
     listo(){const o=S.ord;if(!o||o.est!=='prep')return;o.est='listo';sonar('m');aviso('p','Avisamos al motorizado.');avisoRol('m')},
     mAceptar(){const o=S.ord;if(!o||o.est!=='listo')return;o.est='asignado';o.t.asignado=Date.now();S.m.v='ped';aviso('m','Pedido aceptado. Ve al local.')},
     mLocal(){const o=S.ord;if(!o||o.est!=='asignado')return;o.est='local';sonar('p');aviso('p','Llegó el motorizado. Compara su código.')},
@@ -1401,7 +1475,7 @@ const QR='<svg width="100%" height="100%" viewBox="-2 -2 29 29" role="img" aria-
     mEntregar(){const o=S.ord;if(!o||o.est!=='cobro')return;const pa=o.pago==='efectivo'?'efectivo':S.p.pa||'yape_negocio';if(pa==='yape_negocio'&&!o.yapeOk)return;
       if(S.m.cod.join('')!==o.codE){aviso('m','El código no coincide. Pídeselo otra vez al cliente.',1);return}
       o.est='entregado';o.t.entregado=Date.now();S.ventas+=o.sub;S.entregados++;S.tiempos.push(Math.round((Date.now()-o.t0)/1000));S.top=(o.items.slice().sort((a,b)=>b.q-a.q)[0]||{}).n;
-      if(pa==='efectivo'){S.m.caja+=o.total;S.m.movs.unshift(['Cobro '+o.code,o.total]);S.cuentas.debe+=o.sub}
+      if(pa==='efectivo'){S.efHoy=(S.efHoy||0)+o.total;S.m.caja+=o.total;S.m.movs.unshift(['Cobro '+o.code,o.total]);S.cuentas.debe+=o.sub}
       else if(pa==='solo_delivery'){S.m.caja+=DEL+BOLSA-o.desc;S.m.movs.unshift(['Delivery '+o.code,DEL+BOLSA-o.desc])}
       else S.cuentas.debes+=DEL+BOLSA-o.desc;
       aviso('m','¡Entregado!');aviso('t','¡Tu pedido llegó! Califícalo.');aviso('p','¡Pedido entregado!')}
@@ -1411,6 +1485,7 @@ const QR='<svg width="100%" height="100%" viewBox="-2 -2 29 29" role="img" aria-
     if(k==='agregar'){const p=S.prods.find(x=>x.on);agregar(p.id,1,p.opt?p.opt[1][0]:null);S.t.v='carta';todo();return}
     if(k==='enviar'){S.t.v='pedido';enviar();return}
     if(k==='aceptar'){S.p.v='ped';A.aceptar()}
+    else if(k==='confPago'){S.p.v='ped';S.p.pa=S.p.pa||'yape_negocio';A.confPago()}
     else if(k==='listo'){S.p.v='ped';A.listo()}
     else if(k==='mAceptar'){A.mAceptar()}
     else if(k==='mLocal'){S.m.v='ped';A.mLocal()}
@@ -1443,7 +1518,7 @@ const QR='<svg width="100%" height="100%" viewBox="-2 -2 29 29" role="img" aria-
     else if(d.pt){S.p.tab=d.pt;S.p.v=null}
     else if(d.pv){S.p.v=d.pv}
     else if(d.ppa){S.p.pa=d.ppa}
-    else if(d.pprep){S.p.prep=+d.pprep}
+    else if(d.pprep){S.p.prep=+d.pprep;S.p.prog=false}
     else if(d.ptog){const p=S.prods.find(x=>x.id===+d.ptog);p.on=!p.on;if(!p.on)S.cart=S.cart.filter(x=>x.id!==p.id);aviso('p',p.on?p.n+' vuelve a tu tienda':p.n+' quedó agotado y ya no aparece')}
     else if(d.ppz!==undefined){const m=+d.ppz;S.pausa=m?Date.now()+m*60000:0;S.p.v=null;aviso('p',m?'Tu tienda está en pausa hasta las '+hora(S.pausa):'Listo, ya recibes pedidos otra vez')}
     else if(d.mt){S.m.tab=d.mt;S.m.v=null}
@@ -1459,7 +1534,7 @@ const QR='<svg width="100%" height="100%" viewBox="-2 -2 29 29" role="img" aria-
       case 'pabierto':S.abierto=!S.abierto;aviso('p',S.abierto?'Tu tienda está abierta.':'Tu tienda aparece cerrada.');break;case 'preanudar':S.pausa=0;break;case 'pguia':window.open('/guia/','_blank','noopener');return;
       case 'pver':S.p.v='ped';break;case 'pcerrar':S.p.v=null;break;
       case 'pwa':aviso('p','En la app real se abre WhatsApp con el mensaje y tu QR.');return;
-      case 'paceptar':A.aceptar();break;case 'prechazar':aviso('p','En la app real eliges el motivo y el cliente recibe el aviso.');return;
+      case 'paceptar':A.aceptar();break;case 'pconfpago':A.confPago();break;case 'pprog':S.p.prog=!S.p.prog;break;case 'prechazar':aviso('p','En la app real eliges el motivo y el cliente recibe el aviso.');return;
       case 'plisto':A.listo();break;case 'pentregar':A.pEntregar();break;case 'pyapesi':A.yapeSi();break;case 'pyapeno':aviso('m','El negocio aún no ve el Yape. Espera un momento.');break;
       case 'mdisp':S.m.disp=!S.m.disp;break;case 'mver':S.m.v='ped';break;case 'mcerrar':S.m.v=null;break;
       case 'maceptar':A.mAceptar();break;case 'mlocal':A.mLocal();break;case 'mllegue':A.mLlegue();break;case 'mcobrar':A.mCobrar();break;case 'myape':A.mYape();break;
@@ -1468,6 +1543,7 @@ const QR='<svg width="100%" height="100%" viewBox="-2 -2 29 29" role="img" aria-
     todo()}
   function entrada(k,e){const el=e.target,n=el.dataset&&el.dataset.in;if(!n)return;
     if(n==='tq'){S.t.q=el.value;const b=tel.t.root.getElementById('tL');if(b)b.innerHTML=tLista();return}
+    if(n==='mpaga'){S.t.mpaga=el.value;const o=S.ord,b=tel.m.root.querySelector('[data-mpv]');if(o&&b)b.innerHTML=mpv(Number(String(el.value).replace(',','.'))||0,o.total);return}
     if(/^mc\d$/.test(n)){S.m.cod[+n[2]]=el.value.replace(/\D/g,'').slice(-1);el.value=S.m.cod[+n[2]];const nx=el.nextElementSibling;if(el.value&&nx)nx.focus();return}
     S.t[n]=el.value;
     if(n==='vuelto'){const f=tel.t.root.querySelector('.foot');}
@@ -1478,15 +1554,16 @@ const QR='<svg width="100%" height="100%" viewBox="-2 -2 29 29" role="img" aria-
     if(!S.rubro)return {k:'rubro',rol:'t',n:1,t:'Elige el rubro de tu negocio',s:'Tu tienda, tu panel y la app del motorizado se llenan con productos de ese rubro.'};
     if(!o)return S.cart.length?{k:'enviar',rol:'t',n:2,t:'Envía el pedido como cliente',s:'Abre «Ver tu pedido», elige cómo pagas (prueba Yape) y confirma.'}:{k:'agregar',rol:'t',n:1,t:'Haz un pedido como cliente',s:'En la tienda, toca + en los productos que quieras.'};
     if(o.est==='nuevo')return {k:'aceptar',rol:'p',n:3,t:'¡Te llegó el pedido!',s:'En tu panel ábrelo'+(o.pago==='yape'?', coordina el Yape y elige cómo quedó el pago':'')+'. Elige el tiempo y acéptalo.'};
-    if(o.est==='prep')return {k:'listo',rol:'p',n:4,t:'Prepáralo',s:'Cuando esté listo, toca «Pedido listo para recojo».'};
+    if(o.est==='pago')return {k:'confPago',rol:'p',n:3,t:'Coordina el pago',s:'Escríbele al cliente, elige cómo quedó el pago y desliza «Confirmar y enviar a Pidemás».'};
+    if(o.est==='prep')return {k:'listo',rol:'p',n:4,t:'Prepáralo',s:'Cuando esté listo, desliza «Pedido listo».'};
     if(o.est==='listo')return {k:'mAceptar',rol:'m',n:5,t:'Pidemás asigna un motorizado',s:'En la app del motorizado: acepta el pedido.'};
-    if(o.est==='asignado')return {k:'mLocal',rol:'m',n:5,t:'El motorizado va a tu local',s:'Toca «Llegué al local».'};
+    if(o.est==='asignado')return {k:'mLocal',rol:'m',n:5,t:'El motorizado va a tu local',s:'Desliza «Llegué al local».'};
     if(o.est==='local')return {k:'pEntregar',rol:'p',n:6,t:'Compara el código de recojo',s:'Si coincide con el del motorizado, entrégale el pedido.'};
-    if(o.est==='camino')return {k:'mLlegue',rol:'m',n:7,t:'Va en camino',s:'El cliente lo ve en vivo. Toca «Llegué donde el cliente».'};
-    if(o.est==='llegando')return {k:'mCobrar',rol:'m',n:8,t:'Cobra y entrega',s:'Toca «Cobrar y entregar».'};
+    if(o.est==='camino')return {k:'mLlegue',rol:'m',n:7,t:'Va en camino',s:'El cliente lo ve en vivo. Desliza «Llegué donde el cliente».'};
+    if(o.est==='llegando')return {k:'mCobrar',rol:'m',n:8,t:'Cobra y entrega',s:'Cobra al cliente y desliza para registrar el cobro.'};
     if(o.est==='cobro'){const pa=o.pago==='efectivo'?'efectivo':S.p.pa||'yape_negocio';
-      if(pa==='yape_negocio'&&!o.yapeOk)return o.yapeEsp?{k:'yapeSi',rol:'p',n:8,t:'¿Te llegó el Yape?',s:'El cliente pagó con tu QR. Confírmalo y el motorizado lo sabe al instante.'}:{k:'mYape',rol:'m',n:8,t:'El cliente paga con tu QR',s:'El motorizado muestra tu QR. Toca «El cliente ya yapeó».'};
-      return {k:'mEntregar',rol:'m',n:9,t:'Entrega con el código del cliente',s:'Escribe el código que el cliente ve en su seguimiento y toca «Entregar pedido».'}}
+      if(pa==='yape_negocio'&&!o.yapeOk)return o.yapeEsp?{k:'yapeSi',rol:'p',n:8,t:'¿Te llegó el Yape?',s:'El cliente pagó con tu QR. Confírmalo y el motorizado lo sabe al instante.'}:{k:'mYape',rol:'m',n:8,t:'El cliente paga con tu QR',s:'El motorizado muestra tu QR. Desliza «El cliente ya yapeó».'};
+      return {k:'mEntregar',rol:'m',n:9,t:'Entrega con el código del cliente',s:'Escribe el código que el cliente ve en su seguimiento y desliza «Entregar pedido».'}}
     if(o.est==='entregado'&&!o.cal)return {k:'calificar',rol:'t',n:10,t:'¡Entregado! Califica como cliente',s:'Toca las estrellas en tu tienda.'};
     return {k:'fin',rol:'p',n:10,t:'¡Así funciona Pidemás!',s:'Mira en tu panel Mis pagos, Reportes, Calificaciones y Productos, o haz otro pedido.'};
   }
