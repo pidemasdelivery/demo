@@ -74,3 +74,23 @@
   /* respaldo: por si algo cambió de color sin cambiar la página (estilos que cargan tarde) */
   setInterval(function(){if(!document.hidden)revisarArbol(document.documentElement)},4000);
 })();
+/* Pidemás · el teclado nunca se abre solo: un campo de texto solo se activa cuando la persona lo toca */
+(function(){
+  if(window.__pdSinFoco)return;window.__pdSinFoco=1;
+  var t0=0,tgt=null;
+  addEventListener('pointerdown',function(e){t0=Date.now();try{tgt=e.composedPath?e.composedPath()[0]:e.target}catch(_){tgt=e.target}},true);
+  function campo(el){if(!el||el.nodeType!==1)return false;if(el.isContentEditable||el.tagName==='TEXTAREA')return true;
+    if(el.tagName==='INPUT'){var ty=String(el.getAttribute('type')||'text').toLowerCase();return /^(text|search|tel|email|number|password|url)$/.test(ty)}return false}
+  function tocado(el){if(!tgt||Date.now()-t0>900)return false;
+    try{if(tgt===el||el.contains(tgt))return true;
+      var c=el.closest&&el.closest('label,.sq,.fld,.dfI,.busca,.pdMp,.lp-card,[data-pd-foco]');if(c&&c.contains(tgt)&&!(tgt.closest&&tgt.closest('button,a,[role=button]')))return true;
+      var lb=tgt.closest&&tgt.closest('label');if(lb&&lb.control===el)return true}catch(_){}return false}
+  var of=HTMLElement.prototype.focus;
+  HTMLElement.prototype.focus=function(){if(campo(this)&&!this.hasAttribute('data-pd-foco')&&!tocado(this))return;return of.apply(this,arguments)};
+  /* autofocus de HTML: se quita */
+  function sinAuto(n){try{if(n.nodeType!==1)return;if(n.hasAttribute&&n.hasAttribute('autofocus'))n.removeAttribute('autofocus');var L=n.querySelectorAll?n.querySelectorAll('[autofocus]'):[];for(var i=0;i<L.length;i++)L[i].removeAttribute('autofocus')}catch(_){}}
+  try{new MutationObserver(function(ms){for(var i=0;i<ms.length;i++)for(var j=0;j<ms[i].addedNodes.length;j++)sinAuto(ms[i].addedNodes[j])}).observe(document.documentElement,{childList:true,subtree:true})}catch(_){}
+  /* si algo quedó activo sin que la persona lo tocara (p. ej. el navegador al abrir una ventana), se suelta */
+  addEventListener('focusin',function(e){var el=e.composedPath?e.composedPath()[0]:e.target;if(campo(el)&&!el.hasAttribute('data-pd-foco')&&!tocado(el)){if(Date.now()-t0>900&&!window.__pdTeclaT)try{el.blur()}catch(_){}}},true);
+  addEventListener('keydown',function(e){if(e.key==='Tab'){window.__pdTeclaT=1;setTimeout(function(){window.__pdTeclaT=0},500)}},true);
+})();
